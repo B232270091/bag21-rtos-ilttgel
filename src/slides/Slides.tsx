@@ -397,7 +397,6 @@ export function SummarySlide() {
           <div className="res-lab">хариу хугацаа</div>
         </div>
       </div>
-      <div className="disclaimer">Сургалтын загварын тооцоо. Бодит төхөөрөмж дээр хэмжилт хийх шаардлагатай</div>
     </div>
   )
 }

@@ -1184,16 +1184,6 @@ kbd {
   font-size: 24px;
   opacity: 0.9;
 }
-.disclaimer {
-  margin-top: auto;
-  font-size: 30px;
-  font-weight: 800;
-  color: var(--bad);
-  border: 3px solid var(--bad);
-  border-radius: 12px;
-  padding: 14px 20px;
-  background: #fff5f3;
-}
 
 /* ---------------------------------------------------- Q&A */
 .qa-list {
